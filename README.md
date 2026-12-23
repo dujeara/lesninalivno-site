@@ -1,4 +1,4 @@
-# Lesnina Livno – Namještaj i oprema za dom
+# Lesnina Livno – Namještaj i opremanje doma
 
 Statička web-stranica (jedna stranica `index.html`, bez build koraka).
 
